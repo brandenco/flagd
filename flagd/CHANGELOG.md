@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.20.0](https://github.com/open-feature/flagd/compare/flagd/v0.19.0...flagd/v0.20.0) (2026-11-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* **core:** null resolve variants and free-form reasons ([#2140](https://github.com/open-feature/flagd/issues/2140))
+
+### ✨ New Features
+
+* **core:** null resolve variants and free-form reasons ([#2140](https://github.com/open-feature/flagd/issues/2140)) ([8d36800](https://github.com/open-feature/flagd/commit/8d3680093e2a0184f5f47ceeed7ee88c2392c951))
+* **ofrep:** set feature flag attributes on the evaluation span ([#2106](https://github.com/open-feature/flagd/issues/2106)) ([026170b](https://github.com/open-feature/flagd/commit/026170b6d70261ebe1d3b332fa9be5236b92600e))
+
 ## [0.19.0](https://github.com/open-feature/flagd/compare/flagd/v0.18.2...flagd/v0.19.0) (2026-11-17)
 
 
